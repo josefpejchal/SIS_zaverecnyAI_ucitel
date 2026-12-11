@@ -1,10 +1,10 @@
-# AI tutor Matematiky 1
+# M-učitel
 
 Výukový chatbot pro Matematiku 1 na FSI VUT v Brně. Režim **Učitel** vysvětluje teorii podle přednášek, režim
 **Zkoušející** generuje příklady a kontroluje odpověď i postup. Všechny výsledky počítá a ověřuje SymPy, jazykový
 model (Claude) slouží jen k výkladu, nápovědám a přepisu fotek.
 
-Podrobný popis je v dokumentaci `Dokumentace_AI_tutor.docx`.
+Podrobný popis je v dokumentaci `Dokumentace_M-ucitel.docx`.
 
 ## Spuštění
 

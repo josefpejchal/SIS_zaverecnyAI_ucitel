@@ -12,7 +12,7 @@ import znalosti
 DOTAZU_NA_RELACI = 20
 DOTAZU_ZA_DEN = 200          # dohromady za všechny uživatele, chrání majitele klíče před útratou
 
-st.set_page_config(page_title="Tutor Matematiky 1", page_icon="∫")
+st.set_page_config(page_title="M-učitel", page_icon="∫")
 
 
 def tajne(nazev):
@@ -50,7 +50,7 @@ def povol_dotaz():
 # ---------------------------------------------------------------- přístup a nastavení
 heslo = tajne("HESLO")
 if heslo and not st.session_state.get("prihlasen"):
-    st.title("Tutor Matematiky 1")
+    st.title("M-učitel")
     zadane = st.text_input("Heslo pro studenty", type="password")
     if zadane and hmac.compare_digest(zadane.encode(), str(heslo).encode()):
         st.session_state.prihlasen = True
